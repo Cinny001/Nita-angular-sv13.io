@@ -1,0 +1,12 @@
+.checksugar{
+    display: flex;
+    margin-top: 10px;
+    gap: 30px;
+    margin-left: 30px;
+}
+.checksize{
+    display: flex;
+    margin-top: 10px;
+    gap: 30px;
+    margin-left: 30px;
+}
